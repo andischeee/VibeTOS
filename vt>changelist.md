@@ -44,18 +44,27 @@ Last Gen 2 version. Next one will be the largest update ever i think!
 
 ---
 
-Whats new in v2.2? 12/12/2026
+Whats new in v2.2? `12/12/2026`
 
-Unicode/ASCII toggle in >settings for better compatibility
-+2 clock designs
-Fixed lock screen
-IMAGE & VIDEO SUPPORT (png, jpeg and other)
-Choose 4 different styles for images or videos
-Build in video player
-More functions in >file manager - select, copy, move, paste, rename, bin with restore, and more
-Updated > vt> Find - bookmarks, history, file downloading with automatic saving to ~/Downloads.
-Added notifications on the top
-Other minor updates and major bug fixes
+>Unicode/ASCII toggle in app"settings" for better compatibility
+
+>Added 2 more clock designs
+
+>Fixed lock screen
+
+>IMAGE & VIDEO SUPPORT (png, jpeg and other)
+
+>Choose 4 different styles for images or videos
+
+>Build in video player
+
+>More functions in app"file manager" - select, copy, move, paste, rename, bin with restore, and more
+
+>Updated app"vt> Find" - bookmarks, history, file downloading with automatic saving to ~/Downloads.
+
+>Added notifications on the top
+
+>Other minor updates and major bug fixes
 
 This version doubled in size!
 
