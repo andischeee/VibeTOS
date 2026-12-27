@@ -2,11 +2,11 @@ Whats new in v3.0 "rainbow"? `25/12/2026`
 
 >MOUSE CONTROL
 
->mouse hints
+>Mouse hints
 
 >Reworked top bar - now it has functionality
 
->Reworked >applications - now its a whole category with >app manager 
+>Reworked app"applications" - now its a whole category with app"app manager" 
 
 >Hide apps in categories
 
@@ -18,18 +18,27 @@ A revolutionary gen 3 is finally here! (thus might not seem like much, but i pro
 
 ---
 
-Whats new in v2.3? 17/12/2026
+Whats new in v2.3? `17/12/2026`
 
-Audio format support
-New >player for your favorite music
-Changable volume
-Notification for >player
-Some menu design changes
-Hide yellow hints everywhere in >settings
-New >security - port scanner, open ports, system check, file hashes, password strength and other.
-Added >minesweeper
-Some bugs and holes fixed
->bad apple
+>Audio format support
+
+>New app"player" for your favorite music
+
+>Changable volume
+
+>Notification for app"player"
+
+>Some menu design changes
+
+>Hide yellow hints everywhere in app"settings"
+
+>New app"security" - port scanner, open ports, system check, file hashes, password strength and other.
+
+>Added app"minesweeper"
+
+>Some bugs and holes fixed
+
+>app"bad apple"
 
 Last Gen 2 version. Next one will be the largest update ever i think!
 
