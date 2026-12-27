@@ -1,12 +1,12 @@
 Whats new in v3.0 "rainbow"? 25/12/2026
 
-MOUSE CONTROL
-+ mouse hints
-Reworked top bar - now it has functionality
-Reworked >applications - now its a whole category with >app manager 
-Hide apps in categories
-New rainbow color
-Other design improvements
+>MOUSE CONTROL
+>+ mouse hints
+>Reworked top bar - now it has functionality
+>Reworked >applications - now its a whole category with >app manager 
+>Hide apps in categories
+>New rainbow color
+>Other design improvements
 
 A revolutionary gen 3 is finally here! (thus might not seem like much, but i promise the next update will be the biggest one yet)
 
@@ -122,11 +122,11 @@ Thats a huge update!
 
 Whats new in v1.1? 23/11/2026
 
-Real time update process and time
-Real time >system monitor
-OS Version number and time in >desktop
-More >settings
->calendar
->process manager 
-Useless >disk usage
->text editor & >file search
+>Real time update process and time
+>Real time >system monitor
+>OS Version number and time in >desktop
+>More >settings
+> >calendar
+> >process manager 
+>Useless >disk usage
+> >text editor & >file search
