@@ -70,87 +70,132 @@ This version doubled in size!
 
 ---
 
-Whats new in v2.1? 5/12/2026
+Whats new in v2.1? `5/12/2026`
 
-> vt> Find - web based on DuckDuckGo (Primal design)
-Built in >terminal
-More functions in >network
->text editor >file search moved to >file manager
-Full >file manager rework
-Fully ported >tetris
->snake final (i think) rework
->games are centred now
->power - removed shutdown/reboot linux, added reboot vtos
-More >settings
-Fixed terminal size limit
-Improved vt> security
-Other bug fixes and improvements
+>App"vt> Find" - web based on DuckDuckGo (Primal design)
+
+>Built in app"terminal"
+
+>More functions in app"network"
+
+>App"text editor" app"file search" moved to app"file manager"
+
+>Full app"file manager" rework
+
+>Fully ported app"tetris"
+
+>App"snake" final (i think) rework
+
+>App"games" are centred now
+
+>App"power" - removed shutdown/reboot linux, added reboot vtos
+
+>More settings
+
+>Fixed terminal size limit
+
+>Improved vt> security
+
+>Other bug fixes and improvements
 
 Warning - this version weights +150 kb more than older one!
 
 ---
 
-Whats new in v2.0 "magenta"? 28/11/2026
+Whats new in v2.0 "magenta"? `28/11/2026`
 
-Categories in apps and >settings
-Wi-fi indicator
-Internet speed indicator
-Giant digital clock on menu
-Menu design fix
-Boot logo
-Lockscreen with password
-MORE apps
-EVEN MORE >settings
-Full >settings rework
-More customisation
->file manager changes color
-Mega bug fixes
-...and MORE!
+>Categories in apps and app"settings"
+
+>Wi-fi indicator
+
+>Internet speed indicator
+
+>Giant digital clock on menu
+
+>Menu design fix
+
+>Boot logo
+
+>Lockscreen with password
+
+>MORE apps
+
+>EVEN MORE settings
+
+>Full app"settings" rework
+
+>More customisation
+
+>App"file manager" changes color
+
+>Mega bug fixes
+
+>...and MORE!
 
 Mega update is here now!
 
 ---
 
-Whats new in v1.3? 26/11/2026 
+Whats new in v1.3? `26/11/2026`
 
-About system (updated) in >desktop
-Updated quick status - added battery and disk scale
-Removed exit vtos shortcut - leave system in >power only
-Added >games with >snake and >2048 (new)
->snake bug fixes
-New feature in >snake - menu with settings and records
-Added >stopwatch with milliseconds
-Updated >calculator
-MORE >settings
-Other bug fixes
+>About system (updated) in app"desktop"
+
+>Updated quick status - added battery and disk scale
+
+>Removed exit vtos shortcut - leave system in app"power" only
+
+>Added app"games" with app"snake" and app"2048" (new)
+
+>App"snake" bug fixes
+
+>New feature in app"snake" - menu with settings and records
+
+>Added app"stopwatch" with milliseconds
+
+>Updated app"calculator"
+
+>MORE settings
+
+>Other bug fixes
 
 ---
 
-Whats new in v1.2? 24/11/2026
+Whats new in v1.2? `24/11/2026`
 
-More color customisable UI
-More colors (red, blue, white)
-New logo in >desktop
->system info in >desktop
->sm >pm >du are in one >system center
-More useful >disk usage
-Arrow selection & scroll everywhere
-More >settings (1)
-In >applications you can add new app
-Updated >calendar & added in menu near time
-Added customisable >snake game
+>More color customisable UI
+
+>More colors (red, blue, white)
+
+>New logo in app"desktop"
+
+>App"system info" in app"desktop"
+
+>United app"system center"
+
+>More useful app"disk usage"
+
+>Arrow selection & scroll everywhere
+
+>In app"applications" you can add new app
+
+>Updated app"calendar" & added in menu near time
+
+>Added customisable app"snake" game
 
 Thats a huge update!
   
 ---
 
-Whats new in v1.1? 23/11/2026
+Whats new in v1.1? `23/11/2026`
 
 >Real time update process and time
->Real time >system monitor
->OS Version number and time in >desktop
->More >settings
-> >calendar
-> >process manager 
->Useless >disk usage
-> >text editor & >file search
+
+>Real time app"system monitor"
+
+>OS Version number and time in app"desktop"
+
+>More settings
+
+>Added more apps: calendar, process manager, text editor & file search
+
+>Useless app"disk usage"
