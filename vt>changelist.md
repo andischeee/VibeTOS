@@ -1,4 +1,4 @@
-Whats new in v3.0 "rainbow"? 25/12/2026
+Whats new in v3.0 "rainbow"? `25/12/2026`
 
 >MOUSE CONTROL
 
@@ -6,7 +6,7 @@ Whats new in v3.0 "rainbow"? 25/12/2026
 
 >Reworked top bar - now it has functionality
 
->Reworked ->applications - now its a whole category with >app manager 
+>Reworked >applications - now its a whole category with >app manager 
 
 >Hide apps in categories
 
