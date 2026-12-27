@@ -1,11 +1,17 @@
 Whats new in v3.0 "rainbow"? 25/12/2026
 
 >MOUSE CONTROL
->+ mouse hints
+
+>mouse hints
+
 >Reworked top bar - now it has functionality
->Reworked >applications - now its a whole category with >app manager 
+
+>Reworked ->applications - now its a whole category with >app manager 
+
 >Hide apps in categories
+
 >New rainbow color
+
 >Other design improvements
 
 A revolutionary gen 3 is finally here! (thus might not seem like much, but i promise the next update will be the biggest one yet)
